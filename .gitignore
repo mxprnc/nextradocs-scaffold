@@ -25,3 +25,7 @@ pnpm-debug.log*
 .idea/
 .vscode/*
 !.vscode/extensions.json
+
+# Generated TypeScript and search files
+*.tsbuildinfo
+/public/_pagefind/

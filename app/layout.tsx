@@ -36,6 +36,8 @@ export default async function RootLayout({ children }: RootLayoutProps) {
       <body>
         <Layout
           navbar={navbar}
+          editLink={null}
+          feedback={{ content: null }}
           pageMap={await getPageMap()}
           footer={footer}
         >
